@@ -1,0 +1,6246 @@
+{
+  "num_processed": 260,
+  "timestamp": "2025-12-11T11:15:32.231240",
+  "results": [
+    {
+      "patient_info": {
+        "study": "hippocampus_367.nii",
+        "timestamp": "2025-12-11T11:15:10.207253"
+      },
+      "measurements": {
+        "total_volume_mm3": 4824.0,
+        "anterior_volume_mm3": 2920.0,
+        "posterior_volume_mm3": 1904.0,
+        "voxel_count": 4824,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is above normal range. Clinical correlation recommended.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_304.nii",
+        "timestamp": "2025-12-11T11:15:10.297282"
+      },
+      "measurements": {
+        "total_volume_mm3": 3813.0,
+        "anterior_volume_mm3": 2239.0,
+        "posterior_volume_mm3": 1574.0,
+        "voxel_count": 3813,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_204.nii",
+        "timestamp": "2025-12-11T11:15:10.384100"
+      },
+      "measurements": {
+        "total_volume_mm3": 3498.0,
+        "anterior_volume_mm3": 2083.0,
+        "posterior_volume_mm3": 1415.0,
+        "voxel_count": 3498,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_279.nii",
+        "timestamp": "2025-12-11T11:15:10.460510"
+      },
+      "measurements": {
+        "total_volume_mm3": 3079.0,
+        "anterior_volume_mm3": 1795.0,
+        "posterior_volume_mm3": 1284.0,
+        "voxel_count": 3079,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_308.nii",
+        "timestamp": "2025-12-11T11:15:10.547901"
+      },
+      "measurements": {
+        "total_volume_mm3": 4092.0,
+        "anterior_volume_mm3": 2527.0,
+        "posterior_volume_mm3": 1565.0,
+        "voxel_count": 4092,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_375.nii",
+        "timestamp": "2025-12-11T11:15:10.612403"
+      },
+      "measurements": {
+        "total_volume_mm3": 3900.0,
+        "anterior_volume_mm3": 2045.0,
+        "posterior_volume_mm3": 1855.0,
+        "voxel_count": 3900,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_216.nii",
+        "timestamp": "2025-12-11T11:15:10.673275"
+      },
+      "measurements": {
+        "total_volume_mm3": 3765.0,
+        "anterior_volume_mm3": 2146.0,
+        "posterior_volume_mm3": 1619.0,
+        "voxel_count": 3765,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_316.nii",
+        "timestamp": "2025-12-11T11:15:10.754736"
+      },
+      "measurements": {
+        "total_volume_mm3": 4002.0,
+        "anterior_volume_mm3": 2256.0,
+        "posterior_volume_mm3": 1746.0,
+        "voxel_count": 4002,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_089.nii",
+        "timestamp": "2025-12-11T11:15:10.842555"
+      },
+      "measurements": {
+        "total_volume_mm3": 3721.0,
+        "anterior_volume_mm3": 1830.0,
+        "posterior_volume_mm3": 1891.0,
+        "voxel_count": 3721,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_189.nii",
+        "timestamp": "2025-12-11T11:15:10.918373"
+      },
+      "measurements": {
+        "total_volume_mm3": 3785.0,
+        "anterior_volume_mm3": 2108.0,
+        "posterior_volume_mm3": 1677.0,
+        "voxel_count": 3785,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_243.nii",
+        "timestamp": "2025-12-11T11:15:10.982994"
+      },
+      "measurements": {
+        "total_volume_mm3": 3130.0,
+        "anterior_volume_mm3": 1646.0,
+        "posterior_volume_mm3": 1484.0,
+        "voxel_count": 3130,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_343.nii",
+        "timestamp": "2025-12-11T11:15:11.053298"
+      },
+      "measurements": {
+        "total_volume_mm3": 2937.0,
+        "anterior_volume_mm3": 1456.0,
+        "posterior_volume_mm3": 1481.0,
+        "voxel_count": 2937,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_220.nii",
+        "timestamp": "2025-12-11T11:15:11.138273"
+      },
+      "measurements": {
+        "total_volume_mm3": 3284.0,
+        "anterior_volume_mm3": 2051.0,
+        "posterior_volume_mm3": 1233.0,
+        "voxel_count": 3284,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_097.nii",
+        "timestamp": "2025-12-11T11:15:11.208394"
+      },
+      "measurements": {
+        "total_volume_mm3": 2920.0,
+        "anterior_volume_mm3": 1624.0,
+        "posterior_volume_mm3": 1296.0,
+        "voxel_count": 2920,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_320.nii",
+        "timestamp": "2025-12-11T11:15:11.288116"
+      },
+      "measurements": {
+        "total_volume_mm3": 2680.0,
+        "anterior_volume_mm3": 1383.0,
+        "posterior_volume_mm3": 1297.0,
+        "voxel_count": 2680,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_197.nii",
+        "timestamp": "2025-12-11T11:15:11.366319"
+      },
+      "measurements": {
+        "total_volume_mm3": 3784.0,
+        "anterior_volume_mm3": 2215.0,
+        "posterior_volume_mm3": 1569.0,
+        "voxel_count": 3784,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_351.nii",
+        "timestamp": "2025-12-11T11:15:11.446659"
+      },
+      "measurements": {
+        "total_volume_mm3": 3641.0,
+        "anterior_volume_mm3": 2031.0,
+        "posterior_volume_mm3": 1610.0,
+        "voxel_count": 3641,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_251.nii",
+        "timestamp": "2025-12-11T11:15:11.514500"
+      },
+      "measurements": {
+        "total_volume_mm3": 3756.0,
+        "anterior_volume_mm3": 2365.0,
+        "posterior_volume_mm3": 1391.0,
+        "voxel_count": 3756,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_185.nii",
+        "timestamp": "2025-12-11T11:15:11.596713"
+      },
+      "measurements": {
+        "total_volume_mm3": 3658.0,
+        "anterior_volume_mm3": 2300.0,
+        "posterior_volume_mm3": 1358.0,
+        "voxel_count": 3658,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_332.nii",
+        "timestamp": "2025-12-11T11:15:11.684880"
+      },
+      "measurements": {
+        "total_volume_mm3": 3707.0,
+        "anterior_volume_mm3": 2081.0,
+        "posterior_volume_mm3": 1626.0,
+        "voxel_count": 3707,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_232.nii",
+        "timestamp": "2025-12-11T11:15:11.768782"
+      },
+      "measurements": {
+        "total_volume_mm3": 3180.0,
+        "anterior_volume_mm3": 1787.0,
+        "posterior_volume_mm3": 1393.0,
+        "voxel_count": 3180,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_298.nii",
+        "timestamp": "2025-12-11T11:15:11.851313"
+      },
+      "measurements": {
+        "total_volume_mm3": 3405.0,
+        "anterior_volume_mm3": 2174.0,
+        "posterior_volume_mm3": 1231.0,
+        "voxel_count": 3405,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_152.nii",
+        "timestamp": "2025-12-11T11:15:11.942128"
+      },
+      "measurements": {
+        "total_volume_mm3": 4388.0,
+        "anterior_volume_mm3": 2429.0,
+        "posterior_volume_mm3": 1959.0,
+        "voxel_count": 4388,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_052.nii",
+        "timestamp": "2025-12-11T11:15:12.021505"
+      },
+      "measurements": {
+        "total_volume_mm3": 3725.0,
+        "anterior_volume_mm3": 2064.0,
+        "posterior_volume_mm3": 1661.0,
+        "voxel_count": 3725,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_386.nii",
+        "timestamp": "2025-12-11T11:15:12.104775"
+      },
+      "measurements": {
+        "total_volume_mm3": 3279.0,
+        "anterior_volume_mm3": 1910.0,
+        "posterior_volume_mm3": 1369.0,
+        "voxel_count": 3279,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_286.nii",
+        "timestamp": "2025-12-11T11:15:12.239535"
+      },
+      "measurements": {
+        "total_volume_mm3": 3325.0,
+        "anterior_volume_mm3": 1670.0,
+        "posterior_volume_mm3": 1655.0,
+        "voxel_count": 3325,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_040.nii",
+        "timestamp": "2025-12-11T11:15:12.319931"
+      },
+      "measurements": {
+        "total_volume_mm3": 3838.0,
+        "anterior_volume_mm3": 2152.0,
+        "posterior_volume_mm3": 1686.0,
+        "voxel_count": 3838,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_294.nii",
+        "timestamp": "2025-12-11T11:15:12.399455"
+      },
+      "measurements": {
+        "total_volume_mm3": 3186.0,
+        "anterior_volume_mm3": 1745.0,
+        "posterior_volume_mm3": 1441.0,
+        "voxel_count": 3186,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_023.nii",
+        "timestamp": "2025-12-11T11:15:12.479690"
+      },
+      "measurements": {
+        "total_volume_mm3": 3875.0,
+        "anterior_volume_mm3": 2111.0,
+        "posterior_volume_mm3": 1764.0,
+        "voxel_count": 3875,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_394.nii",
+        "timestamp": "2025-12-11T11:15:12.552634"
+      },
+      "measurements": {
+        "total_volume_mm3": 4200.0,
+        "anterior_volume_mm3": 2466.0,
+        "posterior_volume_mm3": 1734.0,
+        "voxel_count": 4200,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_123.nii",
+        "timestamp": "2025-12-11T11:15:12.629281"
+      },
+      "measurements": {
+        "total_volume_mm3": 3806.0,
+        "anterior_volume_mm3": 2022.0,
+        "posterior_volume_mm3": 1784.0,
+        "voxel_count": 3806,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_176.nii",
+        "timestamp": "2025-12-11T11:15:12.707285"
+      },
+      "measurements": {
+        "total_volume_mm3": 3570.0,
+        "anterior_volume_mm3": 2246.0,
+        "posterior_volume_mm3": 1324.0,
+        "voxel_count": 3570,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_015.nii",
+        "timestamp": "2025-12-11T11:15:12.782765"
+      },
+      "measurements": {
+        "total_volume_mm3": 3008.0,
+        "anterior_volume_mm3": 1729.0,
+        "posterior_volume_mm3": 1279.0,
+        "voxel_count": 3008,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_068.nii",
+        "timestamp": "2025-12-11T11:15:12.862774"
+      },
+      "measurements": {
+        "total_volume_mm3": 2978.0,
+        "anterior_volume_mm3": 1835.0,
+        "posterior_volume_mm3": 1143.0,
+        "voxel_count": 2978,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_019.nii",
+        "timestamp": "2025-12-11T11:15:12.965977"
+      },
+      "measurements": {
+        "total_volume_mm3": 3611.0,
+        "anterior_volume_mm3": 2124.0,
+        "posterior_volume_mm3": 1487.0,
+        "voxel_count": 3611,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_164.nii",
+        "timestamp": "2025-12-11T11:15:13.105968"
+      },
+      "measurements": {
+        "total_volume_mm3": 4593.0,
+        "anterior_volume_mm3": 2791.0,
+        "posterior_volume_mm3": 1802.0,
+        "voxel_count": 4593,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is above normal range. Clinical correlation recommended.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_064.nii",
+        "timestamp": "2025-12-11T11:15:13.197176"
+      },
+      "measurements": {
+        "total_volume_mm3": 4100.0,
+        "anterior_volume_mm3": 2437.0,
+        "posterior_volume_mm3": 1663.0,
+        "voxel_count": 4100,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_107.nii",
+        "timestamp": "2025-12-11T11:15:13.280406"
+      },
+      "measurements": {
+        "total_volume_mm3": 4001.0,
+        "anterior_volume_mm3": 2052.0,
+        "posterior_volume_mm3": 1949.0,
+        "voxel_count": 4001,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_007.nii",
+        "timestamp": "2025-12-11T11:15:13.361797"
+      },
+      "measurements": {
+        "total_volume_mm3": 3599.0,
+        "anterior_volume_mm3": 2041.0,
+        "posterior_volume_mm3": 1558.0,
+        "voxel_count": 3599,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_296.nii",
+        "timestamp": "2025-12-11T11:15:13.457352"
+      },
+      "measurements": {
+        "total_volume_mm3": 4225.0,
+        "anterior_volume_mm3": 2352.0,
+        "posterior_volume_mm3": 1873.0,
+        "voxel_count": 4225,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_288.nii",
+        "timestamp": "2025-12-11T11:15:13.558434"
+      },
+      "measurements": {
+        "total_volume_mm3": 4047.0,
+        "anterior_volume_mm3": 2175.0,
+        "posterior_volume_mm3": 1872.0,
+        "voxel_count": 4047,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_042.nii",
+        "timestamp": "2025-12-11T11:15:13.638321"
+      },
+      "measurements": {
+        "total_volume_mm3": 4171.0,
+        "anterior_volume_mm3": 2239.0,
+        "posterior_volume_mm3": 1932.0,
+        "voxel_count": 4171,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_142.nii",
+        "timestamp": "2025-12-11T11:15:13.727125"
+      },
+      "measurements": {
+        "total_volume_mm3": 2866.0,
+        "anterior_volume_mm3": 1572.0,
+        "posterior_volume_mm3": 1294.0,
+        "voxel_count": 2866,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_133.nii",
+        "timestamp": "2025-12-11T11:15:13.815122"
+      },
+      "measurements": {
+        "total_volume_mm3": 3371.0,
+        "anterior_volume_mm3": 1889.0,
+        "posterior_volume_mm3": 1482.0,
+        "voxel_count": 3371,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_033.nii",
+        "timestamp": "2025-12-11T11:15:13.876912"
+      },
+      "measurements": {
+        "total_volume_mm3": 3629.0,
+        "anterior_volume_mm3": 2079.0,
+        "posterior_volume_mm3": 1550.0,
+        "voxel_count": 3629,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_150.nii",
+        "timestamp": "2025-12-11T11:15:13.956226"
+      },
+      "measurements": {
+        "total_volume_mm3": 3685.0,
+        "anterior_volume_mm3": 2089.0,
+        "posterior_volume_mm3": 1596.0,
+        "voxel_count": 3685,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_050.nii",
+        "timestamp": "2025-12-11T11:15:14.048913"
+      },
+      "measurements": {
+        "total_volume_mm3": 4240.0,
+        "anterior_volume_mm3": 2496.0,
+        "posterior_volume_mm3": 1744.0,
+        "voxel_count": 4240,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_105.nii",
+        "timestamp": "2025-12-11T11:15:14.140586"
+      },
+      "measurements": {
+        "total_volume_mm3": 3300.0,
+        "anterior_volume_mm3": 1860.0,
+        "posterior_volume_mm3": 1440.0,
+        "voxel_count": 3300,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_178.nii",
+        "timestamp": "2025-12-11T11:15:14.239803"
+      },
+      "measurements": {
+        "total_volume_mm3": 2776.0,
+        "anterior_volume_mm3": 1442.0,
+        "posterior_volume_mm3": 1334.0,
+        "voxel_count": 2776,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_166.nii",
+        "timestamp": "2025-12-11T11:15:14.324741"
+      },
+      "measurements": {
+        "total_volume_mm3": 3529.0,
+        "anterior_volume_mm3": 1978.0,
+        "posterior_volume_mm3": 1551.0,
+        "voxel_count": 3529,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_017.nii",
+        "timestamp": "2025-12-11T11:15:14.389807"
+      },
+      "measurements": {
+        "total_volume_mm3": 3753.0,
+        "anterior_volume_mm3": 2495.0,
+        "posterior_volume_mm3": 1258.0,
+        "voxel_count": 3753,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_109.nii",
+        "timestamp": "2025-12-11T11:15:14.464633"
+      },
+      "measurements": {
+        "total_volume_mm3": 3600.0,
+        "anterior_volume_mm3": 2002.0,
+        "posterior_volume_mm3": 1598.0,
+        "voxel_count": 3600,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_074.nii",
+        "timestamp": "2025-12-11T11:15:14.564580"
+      },
+      "measurements": {
+        "total_volume_mm3": 3071.0,
+        "anterior_volume_mm3": 1546.0,
+        "posterior_volume_mm3": 1525.0,
+        "voxel_count": 3071,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_174.nii",
+        "timestamp": "2025-12-11T11:15:14.684382"
+      },
+      "measurements": {
+        "total_volume_mm3": 3882.0,
+        "anterior_volume_mm3": 1942.0,
+        "posterior_volume_mm3": 1940.0,
+        "voxel_count": 3882,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_314.nii",
+        "timestamp": "2025-12-11T11:15:14.782525"
+      },
+      "measurements": {
+        "total_volume_mm3": 3699.0,
+        "anterior_volume_mm3": 2113.0,
+        "posterior_volume_mm3": 1586.0,
+        "voxel_count": 3699,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_269.nii",
+        "timestamp": "2025-12-11T11:15:14.877653"
+      },
+      "measurements": {
+        "total_volume_mm3": 3930.0,
+        "anterior_volume_mm3": 2172.0,
+        "posterior_volume_mm3": 1758.0,
+        "voxel_count": 3930,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_277.nii",
+        "timestamp": "2025-12-11T11:15:14.955193"
+      },
+      "measurements": {
+        "total_volume_mm3": 3657.0,
+        "anterior_volume_mm3": 1988.0,
+        "posterior_volume_mm3": 1669.0,
+        "voxel_count": 3657,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_318.nii",
+        "timestamp": "2025-12-11T11:15:15.032562"
+      },
+      "measurements": {
+        "total_volume_mm3": 3736.0,
+        "anterior_volume_mm3": 2209.0,
+        "posterior_volume_mm3": 1527.0,
+        "voxel_count": 3736,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_265.nii",
+        "timestamp": "2025-12-11T11:15:15.114467"
+      },
+      "measurements": {
+        "total_volume_mm3": 3207.0,
+        "anterior_volume_mm3": 1650.0,
+        "posterior_volume_mm3": 1557.0,
+        "voxel_count": 3207,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_330.nii",
+        "timestamp": "2025-12-11T11:15:15.204585"
+      },
+      "measurements": {
+        "total_volume_mm3": 4096.0,
+        "anterior_volume_mm3": 2439.0,
+        "posterior_volume_mm3": 1657.0,
+        "voxel_count": 4096,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_087.nii",
+        "timestamp": "2025-12-11T11:15:15.281319"
+      },
+      "measurements": {
+        "total_volume_mm3": 3905.0,
+        "anterior_volume_mm3": 2156.0,
+        "posterior_volume_mm3": 1749.0,
+        "voxel_count": 3905,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_230.nii",
+        "timestamp": "2025-12-11T11:15:15.391189"
+      },
+      "measurements": {
+        "total_volume_mm3": 3671.0,
+        "anterior_volume_mm3": 1914.0,
+        "posterior_volume_mm3": 1757.0,
+        "voxel_count": 3671,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_199.nii",
+        "timestamp": "2025-12-11T11:15:15.475394"
+      },
+      "measurements": {
+        "total_volume_mm3": 2362.0,
+        "anterior_volume_mm3": 1302.0,
+        "posterior_volume_mm3": 1060.0,
+        "voxel_count": 2362,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is below normal range. May indicate atrophy. Clinical correlation recommended.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_099.nii",
+        "timestamp": "2025-12-11T11:15:15.551743"
+      },
+      "measurements": {
+        "total_volume_mm3": 2873.0,
+        "anterior_volume_mm3": 1460.0,
+        "posterior_volume_mm3": 1413.0,
+        "voxel_count": 2873,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_353.nii",
+        "timestamp": "2025-12-11T11:15:15.615390"
+      },
+      "measurements": {
+        "total_volume_mm3": 3206.0,
+        "anterior_volume_mm3": 1825.0,
+        "posterior_volume_mm3": 1381.0,
+        "voxel_count": 3206,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_253.nii",
+        "timestamp": "2025-12-11T11:15:15.696236"
+      },
+      "measurements": {
+        "total_volume_mm3": 3764.0,
+        "anterior_volume_mm3": 2315.0,
+        "posterior_volume_mm3": 1449.0,
+        "voxel_count": 3764,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_222.nii",
+        "timestamp": "2025-12-11T11:15:15.785671"
+      },
+      "measurements": {
+        "total_volume_mm3": 3239.0,
+        "anterior_volume_mm3": 2225.0,
+        "posterior_volume_mm3": 1014.0,
+        "voxel_count": 3239,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_095.nii",
+        "timestamp": "2025-12-11T11:15:15.867447"
+      },
+      "measurements": {
+        "total_volume_mm3": 4066.0,
+        "anterior_volume_mm3": 2451.0,
+        "posterior_volume_mm3": 1615.0,
+        "voxel_count": 4066,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_322.nii",
+        "timestamp": "2025-12-11T11:15:15.961452"
+      },
+      "measurements": {
+        "total_volume_mm3": 3557.0,
+        "anterior_volume_mm3": 2068.0,
+        "posterior_volume_mm3": 1489.0,
+        "voxel_count": 3557,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_195.nii",
+        "timestamp": "2025-12-11T11:15:16.033947"
+      },
+      "measurements": {
+        "total_volume_mm3": 3635.0,
+        "anterior_volume_mm3": 1998.0,
+        "posterior_volume_mm3": 1637.0,
+        "voxel_count": 3635,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_341.nii",
+        "timestamp": "2025-12-11T11:15:16.108838"
+      },
+      "measurements": {
+        "total_volume_mm3": 3293.0,
+        "anterior_volume_mm3": 1840.0,
+        "posterior_volume_mm3": 1453.0,
+        "voxel_count": 3293,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_070.nii",
+        "timestamp": "2025-12-11T11:15:16.315853"
+      },
+      "measurements": {
+        "total_volume_mm3": 3875.0,
+        "anterior_volume_mm3": 2152.0,
+        "posterior_volume_mm3": 1723.0,
+        "voxel_count": 3875,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_170.nii",
+        "timestamp": "2025-12-11T11:15:16.391290"
+      },
+      "measurements": {
+        "total_volume_mm3": 3536.0,
+        "anterior_volume_mm3": 1894.0,
+        "posterior_volume_mm3": 1642.0,
+        "voxel_count": 3536,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_101.nii",
+        "timestamp": "2025-12-11T11:15:16.471858"
+      },
+      "measurements": {
+        "total_volume_mm3": 3948.0,
+        "anterior_volume_mm3": 2166.0,
+        "posterior_volume_mm3": 1782.0,
+        "voxel_count": 3948,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_001.nii",
+        "timestamp": "2025-12-11T11:15:16.561801"
+      },
+      "measurements": {
+        "total_volume_mm3": 3390.0,
+        "anterior_volume_mm3": 1678.0,
+        "posterior_volume_mm3": 1712.0,
+        "voxel_count": 3390,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_162.nii",
+        "timestamp": "2025-12-11T11:15:16.685506"
+      },
+      "measurements": {
+        "total_volume_mm3": 3742.0,
+        "anterior_volume_mm3": 1998.0,
+        "posterior_volume_mm3": 1744.0,
+        "voxel_count": 3742,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_380.nii",
+        "timestamp": "2025-12-11T11:15:16.793569"
+      },
+      "measurements": {
+        "total_volume_mm3": 3392.0,
+        "anterior_volume_mm3": 1723.0,
+        "posterior_volume_mm3": 1669.0,
+        "voxel_count": 3392,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_037.nii",
+        "timestamp": "2025-12-11T11:15:16.869323"
+      },
+      "measurements": {
+        "total_volume_mm3": 3535.0,
+        "anterior_volume_mm3": 1978.0,
+        "posterior_volume_mm3": 1557.0,
+        "voxel_count": 3535,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_280.nii",
+        "timestamp": "2025-12-11T11:15:16.938947"
+      },
+      "measurements": {
+        "total_volume_mm3": 2889.0,
+        "anterior_volume_mm3": 1609.0,
+        "posterior_volume_mm3": 1280.0,
+        "voxel_count": 2889,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_154.nii",
+        "timestamp": "2025-12-11T11:15:17.027898"
+      },
+      "measurements": {
+        "total_volume_mm3": 3390.0,
+        "anterior_volume_mm3": 1669.0,
+        "posterior_volume_mm3": 1721.0,
+        "voxel_count": 3390,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_058.nii",
+        "timestamp": "2025-12-11T11:15:17.111206"
+      },
+      "measurements": {
+        "total_volume_mm3": 3627.0,
+        "anterior_volume_mm3": 1957.0,
+        "posterior_volume_mm3": 1670.0,
+        "voxel_count": 3627,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_158.nii",
+        "timestamp": "2025-12-11T11:15:17.188660"
+      },
+      "measurements": {
+        "total_volume_mm3": 4153.0,
+        "anterior_volume_mm3": 2415.0,
+        "posterior_volume_mm3": 1738.0,
+        "voxel_count": 4153,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_292.nii",
+        "timestamp": "2025-12-11T11:15:17.271596"
+      },
+      "measurements": {
+        "total_volume_mm3": 4038.0,
+        "anterior_volume_mm3": 2539.0,
+        "posterior_volume_mm3": 1499.0,
+        "voxel_count": 4038,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_025.nii",
+        "timestamp": "2025-12-11T11:15:17.337703"
+      },
+      "measurements": {
+        "total_volume_mm3": 3774.0,
+        "anterior_volume_mm3": 2363.0,
+        "posterior_volume_mm3": 1411.0,
+        "voxel_count": 3774,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_125.nii",
+        "timestamp": "2025-12-11T11:15:17.432425"
+      },
+      "measurements": {
+        "total_volume_mm3": 2803.0,
+        "anterior_volume_mm3": 1764.0,
+        "posterior_volume_mm3": 1039.0,
+        "voxel_count": 2803,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_046.nii",
+        "timestamp": "2025-12-11T11:15:17.521012"
+      },
+      "measurements": {
+        "total_volume_mm3": 3664.0,
+        "anterior_volume_mm3": 2019.0,
+        "posterior_volume_mm3": 1645.0,
+        "voxel_count": 3664,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_146.nii",
+        "timestamp": "2025-12-11T11:15:17.589324"
+      },
+      "measurements": {
+        "total_volume_mm3": 4056.0,
+        "anterior_volume_mm3": 2459.0,
+        "posterior_volume_mm3": 1597.0,
+        "voxel_count": 4056,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_226.nii",
+        "timestamp": "2025-12-11T11:15:17.643150"
+      },
+      "measurements": {
+        "total_volume_mm3": 2673.0,
+        "anterior_volume_mm3": 1535.0,
+        "posterior_volume_mm3": 1138.0,
+        "voxel_count": 2673,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_091.nii",
+        "timestamp": "2025-12-11T11:15:17.726258"
+      },
+      "measurements": {
+        "total_volume_mm3": 3263.0,
+        "anterior_volume_mm3": 1532.0,
+        "posterior_volume_mm3": 1731.0,
+        "voxel_count": 3263,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_326.nii",
+        "timestamp": "2025-12-11T11:15:17.828433"
+      },
+      "measurements": {
+        "total_volume_mm3": 4004.0,
+        "anterior_volume_mm3": 2325.0,
+        "posterior_volume_mm3": 1679.0,
+        "voxel_count": 4004,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_245.nii",
+        "timestamp": "2025-12-11T11:15:17.916879"
+      },
+      "measurements": {
+        "total_volume_mm3": 3760.0,
+        "anterior_volume_mm3": 2016.0,
+        "posterior_volume_mm3": 1744.0,
+        "voxel_count": 3760,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_345.nii",
+        "timestamp": "2025-12-11T11:15:17.979247"
+      },
+      "measurements": {
+        "total_volume_mm3": 3427.0,
+        "anterior_volume_mm3": 2033.0,
+        "posterior_volume_mm3": 1394.0,
+        "voxel_count": 3427,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_238.nii",
+        "timestamp": "2025-12-11T11:15:18.072286"
+      },
+      "measurements": {
+        "total_volume_mm3": 4420.0,
+        "anterior_volume_mm3": 2767.0,
+        "posterior_volume_mm3": 1653.0,
+        "voxel_count": 4420,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_338.nii",
+        "timestamp": "2025-12-11T11:15:18.174370"
+      },
+      "measurements": {
+        "total_volume_mm3": 3529.0,
+        "anterior_volume_mm3": 2153.0,
+        "posterior_volume_mm3": 1376.0,
+        "voxel_count": 3529,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_349.nii",
+        "timestamp": "2025-12-11T11:15:18.258610"
+      },
+      "measurements": {
+        "total_volume_mm3": 3103.0,
+        "anterior_volume_mm3": 1533.0,
+        "posterior_volume_mm3": 1570.0,
+        "voxel_count": 3103,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_249.nii",
+        "timestamp": "2025-12-11T11:15:18.321736"
+      },
+      "measurements": {
+        "total_volume_mm3": 3583.0,
+        "anterior_volume_mm3": 1970.0,
+        "posterior_volume_mm3": 1613.0,
+        "voxel_count": 3583,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_334.nii",
+        "timestamp": "2025-12-11T11:15:18.401007"
+      },
+      "measurements": {
+        "total_volume_mm3": 2791.0,
+        "anterior_volume_mm3": 1486.0,
+        "posterior_volume_mm3": 1305.0,
+        "voxel_count": 2791,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_083.nii",
+        "timestamp": "2025-12-11T11:15:18.494225"
+      },
+      "measurements": {
+        "total_volume_mm3": 3585.0,
+        "anterior_volume_mm3": 1986.0,
+        "posterior_volume_mm3": 1599.0,
+        "voxel_count": 3585,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_234.nii",
+        "timestamp": "2025-12-11T11:15:18.596667"
+      },
+      "measurements": {
+        "total_volume_mm3": 3660.0,
+        "anterior_volume_mm3": 1941.0,
+        "posterior_volume_mm3": 1719.0,
+        "voxel_count": 3660,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_257.nii",
+        "timestamp": "2025-12-11T11:15:18.688830"
+      },
+      "measurements": {
+        "total_volume_mm3": 3412.0,
+        "anterior_volume_mm3": 1720.0,
+        "posterior_volume_mm3": 1692.0,
+        "voxel_count": 3412,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_302.nii",
+        "timestamp": "2025-12-11T11:15:18.773735"
+      },
+      "measurements": {
+        "total_volume_mm3": 3701.0,
+        "anterior_volume_mm3": 2126.0,
+        "posterior_volume_mm3": 1575.0,
+        "voxel_count": 3701,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_361.nii",
+        "timestamp": "2025-12-11T11:15:18.846878"
+      },
+      "measurements": {
+        "total_volume_mm3": 3544.0,
+        "anterior_volume_mm3": 2134.0,
+        "posterior_volume_mm3": 1410.0,
+        "voxel_count": 3544,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_261.nii",
+        "timestamp": "2025-12-11T11:15:18.931131"
+      },
+      "measurements": {
+        "total_volume_mm3": 4552.0,
+        "anterior_volume_mm3": 2802.0,
+        "posterior_volume_mm3": 1750.0,
+        "voxel_count": 4552,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is above normal range. Clinical correlation recommended.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_210.nii",
+        "timestamp": "2025-12-11T11:15:19.000308"
+      },
+      "measurements": {
+        "total_volume_mm3": 3531.0,
+        "anterior_volume_mm3": 2038.0,
+        "posterior_volume_mm3": 1493.0,
+        "voxel_count": 3531,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_310.nii",
+        "timestamp": "2025-12-11T11:15:19.089730"
+      },
+      "measurements": {
+        "total_volume_mm3": 4091.0,
+        "anterior_volume_mm3": 2208.0,
+        "posterior_volume_mm3": 1883.0,
+        "voxel_count": 4091,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_373.nii",
+        "timestamp": "2025-12-11T11:15:19.174921"
+      },
+      "measurements": {
+        "total_volume_mm3": 4044.0,
+        "anterior_volume_mm3": 2241.0,
+        "posterior_volume_mm3": 1803.0,
+        "voxel_count": 4044,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_355.nii",
+        "timestamp": "2025-12-11T11:15:19.261112"
+      },
+      "measurements": {
+        "total_volume_mm3": 3705.0,
+        "anterior_volume_mm3": 2137.0,
+        "posterior_volume_mm3": 1568.0,
+        "voxel_count": 3705,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_328.nii",
+        "timestamp": "2025-12-11T11:15:19.338642"
+      },
+      "measurements": {
+        "total_volume_mm3": 4186.0,
+        "anterior_volume_mm3": 2636.0,
+        "posterior_volume_mm3": 1550.0,
+        "voxel_count": 4186,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_228.nii",
+        "timestamp": "2025-12-11T11:15:19.409614"
+      },
+      "measurements": {
+        "total_volume_mm3": 3936.0,
+        "anterior_volume_mm3": 2331.0,
+        "posterior_volume_mm3": 1605.0,
+        "voxel_count": 3936,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_181.nii",
+        "timestamp": "2025-12-11T11:15:19.500629"
+      },
+      "measurements": {
+        "total_volume_mm3": 3912.0,
+        "anterior_volume_mm3": 2141.0,
+        "posterior_volume_mm3": 1771.0,
+        "voxel_count": 3912,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_336.nii",
+        "timestamp": "2025-12-11T11:15:19.605545"
+      },
+      "measurements": {
+        "total_volume_mm3": 2789.0,
+        "anterior_volume_mm3": 1421.0,
+        "posterior_volume_mm3": 1368.0,
+        "voxel_count": 2789,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_236.nii",
+        "timestamp": "2025-12-11T11:15:19.723411"
+      },
+      "measurements": {
+        "total_volume_mm3": 3427.0,
+        "anterior_volume_mm3": 1999.0,
+        "posterior_volume_mm3": 1428.0,
+        "voxel_count": 3427,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_259.nii",
+        "timestamp": "2025-12-11T11:15:19.793009"
+      },
+      "measurements": {
+        "total_volume_mm3": 2988.0,
+        "anterior_volume_mm3": 1577.0,
+        "posterior_volume_mm3": 1411.0,
+        "voxel_count": 2988,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_359.nii",
+        "timestamp": "2025-12-11T11:15:19.886131"
+      },
+      "measurements": {
+        "total_volume_mm3": 3222.0,
+        "anterior_volume_mm3": 1786.0,
+        "posterior_volume_mm3": 1436.0,
+        "voxel_count": 3222,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_224.nii",
+        "timestamp": "2025-12-11T11:15:19.966988"
+      },
+      "measurements": {
+        "total_volume_mm3": 4084.0,
+        "anterior_volume_mm3": 2521.0,
+        "posterior_volume_mm3": 1563.0,
+        "voxel_count": 4084,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_093.nii",
+        "timestamp": "2025-12-11T11:15:20.065545"
+      },
+      "measurements": {
+        "total_volume_mm3": 3697.0,
+        "anterior_volume_mm3": 1949.0,
+        "posterior_volume_mm3": 1748.0,
+        "voxel_count": 3697,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_193.nii",
+        "timestamp": "2025-12-11T11:15:20.127945"
+      },
+      "measurements": {
+        "total_volume_mm3": 3078.0,
+        "anterior_volume_mm3": 1659.0,
+        "posterior_volume_mm3": 1419.0,
+        "voxel_count": 3078,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_212.nii",
+        "timestamp": "2025-12-11T11:15:20.202462"
+      },
+      "measurements": {
+        "total_volume_mm3": 4154.0,
+        "anterior_volume_mm3": 2235.0,
+        "posterior_volume_mm3": 1919.0,
+        "voxel_count": 4154,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_363.nii",
+        "timestamp": "2025-12-11T11:15:20.300790"
+      },
+      "measurements": {
+        "total_volume_mm3": 4100.0,
+        "anterior_volume_mm3": 2244.0,
+        "posterior_volume_mm3": 1856.0,
+        "voxel_count": 4100,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_263.nii",
+        "timestamp": "2025-12-11T11:15:20.387066"
+      },
+      "measurements": {
+        "total_volume_mm3": 3710.0,
+        "anterior_volume_mm3": 2009.0,
+        "posterior_volume_mm3": 1701.0,
+        "voxel_count": 3710,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_300.nii",
+        "timestamp": "2025-12-11T11:15:20.468017"
+      },
+      "measurements": {
+        "total_volume_mm3": 3591.0,
+        "anterior_volume_mm3": 2070.0,
+        "posterior_volume_mm3": 1521.0,
+        "voxel_count": 3591,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_160.nii",
+        "timestamp": "2025-12-11T11:15:20.528606"
+      },
+      "measurements": {
+        "total_volume_mm3": 3228.0,
+        "anterior_volume_mm3": 1994.0,
+        "posterior_volume_mm3": 1234.0,
+        "voxel_count": 3228,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_060.nii",
+        "timestamp": "2025-12-11T11:15:20.613309"
+      },
+      "measurements": {
+        "total_volume_mm3": 3349.0,
+        "anterior_volume_mm3": 1936.0,
+        "posterior_volume_mm3": 1413.0,
+        "voxel_count": 3349,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_003.nii",
+        "timestamp": "2025-12-11T11:15:20.694292"
+      },
+      "measurements": {
+        "total_volume_mm3": 3750.0,
+        "anterior_volume_mm3": 1994.0,
+        "posterior_volume_mm3": 1756.0,
+        "voxel_count": 3750,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_172.nii",
+        "timestamp": "2025-12-11T11:15:20.763038"
+      },
+      "measurements": {
+        "total_volume_mm3": 4291.0,
+        "anterior_volume_mm3": 2303.0,
+        "posterior_volume_mm3": 1988.0,
+        "voxel_count": 4291,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_011.nii",
+        "timestamp": "2025-12-11T11:15:20.843973"
+      },
+      "measurements": {
+        "total_volume_mm3": 3771.0,
+        "anterior_volume_mm3": 2223.0,
+        "posterior_volume_mm3": 1548.0,
+        "voxel_count": 3771,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_044.nii",
+        "timestamp": "2025-12-11T11:15:20.918222"
+      },
+      "measurements": {
+        "total_volume_mm3": 3857.0,
+        "anterior_volume_mm3": 2236.0,
+        "posterior_volume_mm3": 1621.0,
+        "voxel_count": 3857,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_144.nii",
+        "timestamp": "2025-12-11T11:15:21.009993"
+      },
+      "measurements": {
+        "total_volume_mm3": 2732.0,
+        "anterior_volume_mm3": 1477.0,
+        "posterior_volume_mm3": 1255.0,
+        "voxel_count": 2732,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_039.nii",
+        "timestamp": "2025-12-11T11:15:21.097443"
+      },
+      "measurements": {
+        "total_volume_mm3": 3903.0,
+        "anterior_volume_mm3": 2283.0,
+        "posterior_volume_mm3": 1620.0,
+        "voxel_count": 3903,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_290.nii",
+        "timestamp": "2025-12-11T11:15:21.186792"
+      },
+      "measurements": {
+        "total_volume_mm3": 3598.0,
+        "anterior_volume_mm3": 1940.0,
+        "posterior_volume_mm3": 1658.0,
+        "voxel_count": 3598,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_390.nii",
+        "timestamp": "2025-12-11T11:15:21.274467"
+      },
+      "measurements": {
+        "total_volume_mm3": 3586.0,
+        "anterior_volume_mm3": 2183.0,
+        "posterior_volume_mm3": 1403.0,
+        "voxel_count": 3586,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_127.nii",
+        "timestamp": "2025-12-11T11:15:21.359632"
+      },
+      "measurements": {
+        "total_volume_mm3": 4000.0,
+        "anterior_volume_mm3": 2295.0,
+        "posterior_volume_mm3": 1705.0,
+        "voxel_count": 4000,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_156.nii",
+        "timestamp": "2025-12-11T11:15:21.432252"
+      },
+      "measurements": {
+        "total_volume_mm3": 4336.0,
+        "anterior_volume_mm3": 2544.0,
+        "posterior_volume_mm3": 1792.0,
+        "voxel_count": 4336,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_056.nii",
+        "timestamp": "2025-12-11T11:15:21.547999"
+      },
+      "measurements": {
+        "total_volume_mm3": 3729.0,
+        "anterior_volume_mm3": 1998.0,
+        "posterior_volume_mm3": 1731.0,
+        "voxel_count": 3729,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_148.nii",
+        "timestamp": "2025-12-11T11:15:21.626367"
+      },
+      "measurements": {
+        "total_volume_mm3": 3803.0,
+        "anterior_volume_mm3": 2382.0,
+        "posterior_volume_mm3": 1421.0,
+        "voxel_count": 3803,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_048.nii",
+        "timestamp": "2025-12-11T11:15:21.707888"
+      },
+      "measurements": {
+        "total_volume_mm3": 3603.0,
+        "anterior_volume_mm3": 2388.0,
+        "posterior_volume_mm3": 1215.0,
+        "voxel_count": 3603,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_135.nii",
+        "timestamp": "2025-12-11T11:15:21.778003"
+      },
+      "measurements": {
+        "total_volume_mm3": 3193.0,
+        "anterior_volume_mm3": 1695.0,
+        "posterior_volume_mm3": 1498.0,
+        "voxel_count": 3193,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_035.nii",
+        "timestamp": "2025-12-11T11:15:21.860033"
+      },
+      "measurements": {
+        "total_volume_mm3": 3333.0,
+        "anterior_volume_mm3": 1817.0,
+        "posterior_volume_mm3": 1516.0,
+        "voxel_count": 3333,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_282.nii",
+        "timestamp": "2025-12-11T11:15:21.935502"
+      },
+      "measurements": {
+        "total_volume_mm3": 2962.0,
+        "anterior_volume_mm3": 1637.0,
+        "posterior_volume_mm3": 1325.0,
+        "voxel_count": 2962,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_169.nii",
+        "timestamp": "2025-12-11T11:15:22.018261"
+      },
+      "measurements": {
+        "total_volume_mm3": 3193.0,
+        "anterior_volume_mm3": 1667.0,
+        "posterior_volume_mm3": 1526.0,
+        "voxel_count": 3193,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_114.nii",
+        "timestamp": "2025-12-11T11:15:22.113318"
+      },
+      "measurements": {
+        "total_volume_mm3": 3683.0,
+        "anterior_volume_mm3": 2539.0,
+        "posterior_volume_mm3": 1144.0,
+        "voxel_count": 3683,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_014.nii",
+        "timestamp": "2025-12-11T11:15:22.201968"
+      },
+      "measurements": {
+        "total_volume_mm3": 4194.0,
+        "anterior_volume_mm3": 2360.0,
+        "posterior_volume_mm3": 1834.0,
+        "voxel_count": 4194,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_177.nii",
+        "timestamp": "2025-12-11T11:15:22.270278"
+      },
+      "measurements": {
+        "total_volume_mm3": 2679.0,
+        "anterior_volume_mm3": 1230.0,
+        "posterior_volume_mm3": 1449.0,
+        "voxel_count": 2679,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_077.nii",
+        "timestamp": "2025-12-11T11:15:22.369939"
+      },
+      "measurements": {
+        "total_volume_mm3": 3599.0,
+        "anterior_volume_mm3": 2070.0,
+        "posterior_volume_mm3": 1529.0,
+        "voxel_count": 3599,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_006.nii",
+        "timestamp": "2025-12-11T11:15:22.447777"
+      },
+      "measurements": {
+        "total_volume_mm3": 4305.0,
+        "anterior_volume_mm3": 2479.0,
+        "posterior_volume_mm3": 1826.0,
+        "voxel_count": 4305,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_106.nii",
+        "timestamp": "2025-12-11T11:15:22.522864"
+      },
+      "measurements": {
+        "total_volume_mm3": 3306.0,
+        "anterior_volume_mm3": 1882.0,
+        "posterior_volume_mm3": 1424.0,
+        "voxel_count": 3306,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_065.nii",
+        "timestamp": "2025-12-11T11:15:22.623559"
+      },
+      "measurements": {
+        "total_volume_mm3": 4169.0,
+        "anterior_volume_mm3": 2306.0,
+        "posterior_volume_mm3": 1863.0,
+        "voxel_count": 4169,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_165.nii",
+        "timestamp": "2025-12-11T11:15:22.699422"
+      },
+      "measurements": {
+        "total_volume_mm3": 3362.0,
+        "anterior_volume_mm3": 1989.0,
+        "posterior_volume_mm3": 1373.0,
+        "voxel_count": 3362,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_287.nii",
+        "timestamp": "2025-12-11T11:15:22.812711"
+      },
+      "measurements": {
+        "total_volume_mm3": 3640.0,
+        "anterior_volume_mm3": 1870.0,
+        "posterior_volume_mm3": 1770.0,
+        "voxel_count": 3640,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_130.nii",
+        "timestamp": "2025-12-11T11:15:22.915281"
+      },
+      "measurements": {
+        "total_volume_mm3": 3647.0,
+        "anterior_volume_mm3": 1925.0,
+        "posterior_volume_mm3": 1722.0,
+        "voxel_count": 3647,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_387.nii",
+        "timestamp": "2025-12-11T11:15:22.977576"
+      },
+      "measurements": {
+        "total_volume_mm3": 3501.0,
+        "anterior_volume_mm3": 1865.0,
+        "posterior_volume_mm3": 1636.0,
+        "voxel_count": 3501,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_053.nii",
+        "timestamp": "2025-12-11T11:15:23.072302"
+      },
+      "measurements": {
+        "total_volume_mm3": 3883.0,
+        "anterior_volume_mm3": 2036.0,
+        "posterior_volume_mm3": 1847.0,
+        "voxel_count": 3883,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_299.nii",
+        "timestamp": "2025-12-11T11:15:23.133746"
+      },
+      "measurements": {
+        "total_volume_mm3": 3549.0,
+        "anterior_volume_mm3": 1838.0,
+        "posterior_volume_mm3": 1711.0,
+        "voxel_count": 3549,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_295.nii",
+        "timestamp": "2025-12-11T11:15:23.229191"
+      },
+      "measurements": {
+        "total_volume_mm3": 4215.0,
+        "anterior_volume_mm3": 2376.0,
+        "posterior_volume_mm3": 1839.0,
+        "voxel_count": 4215,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_141.nii",
+        "timestamp": "2025-12-11T11:15:23.328214"
+      },
+      "measurements": {
+        "total_volume_mm3": 2951.0,
+        "anterior_volume_mm3": 1576.0,
+        "posterior_volume_mm3": 1375.0,
+        "voxel_count": 2951,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_041.nii",
+        "timestamp": "2025-12-11T11:15:23.421273"
+      },
+      "measurements": {
+        "total_volume_mm3": 3979.0,
+        "anterior_volume_mm3": 2100.0,
+        "posterior_volume_mm3": 1879.0,
+        "voxel_count": 3979,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_321.nii",
+        "timestamp": "2025-12-11T11:15:23.506819"
+      },
+      "measurements": {
+        "total_volume_mm3": 3271.0,
+        "anterior_volume_mm3": 1823.0,
+        "posterior_volume_mm3": 1448.0,
+        "voxel_count": 3271,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_221.nii",
+        "timestamp": "2025-12-11T11:15:23.586666"
+      },
+      "measurements": {
+        "total_volume_mm3": 2573.0,
+        "anterior_volume_mm3": 1462.0,
+        "posterior_volume_mm3": 1111.0,
+        "voxel_count": 2573,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_096.nii",
+        "timestamp": "2025-12-11T11:15:23.684368"
+      },
+      "measurements": {
+        "total_volume_mm3": 3486.0,
+        "anterior_volume_mm3": 1974.0,
+        "posterior_volume_mm3": 1512.0,
+        "voxel_count": 3486,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_242.nii",
+        "timestamp": "2025-12-11T11:15:23.770027"
+      },
+      "measurements": {
+        "total_volume_mm3": 4635.0,
+        "anterior_volume_mm3": 2861.0,
+        "posterior_volume_mm3": 1774.0,
+        "voxel_count": 4635,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is above normal range. Clinical correlation recommended.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_188.nii",
+        "timestamp": "2025-12-11T11:15:23.862038"
+      },
+      "measurements": {
+        "total_volume_mm3": 3694.0,
+        "anterior_volume_mm3": 1869.0,
+        "posterior_volume_mm3": 1825.0,
+        "voxel_count": 3694,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_088.nii",
+        "timestamp": "2025-12-11T11:15:23.943925"
+      },
+      "measurements": {
+        "total_volume_mm3": 4146.0,
+        "anterior_volume_mm3": 2521.0,
+        "posterior_volume_mm3": 1625.0,
+        "voxel_count": 4146,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_084.nii",
+        "timestamp": "2025-12-11T11:15:24.026877"
+      },
+      "measurements": {
+        "total_volume_mm3": 3551.0,
+        "anterior_volume_mm3": 1963.0,
+        "posterior_volume_mm3": 1588.0,
+        "voxel_count": 3551,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_233.nii",
+        "timestamp": "2025-12-11T11:15:24.101928"
+      },
+      "measurements": {
+        "total_volume_mm3": 3580.0,
+        "anterior_volume_mm3": 1867.0,
+        "posterior_volume_mm3": 1713.0,
+        "voxel_count": 3580,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_184.nii",
+        "timestamp": "2025-12-11T11:15:24.181256"
+      },
+      "measurements": {
+        "total_volume_mm3": 4153.0,
+        "anterior_volume_mm3": 2290.0,
+        "posterior_volume_mm3": 1863.0,
+        "voxel_count": 4153,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_333.nii",
+        "timestamp": "2025-12-11T11:15:24.277454"
+      },
+      "measurements": {
+        "total_volume_mm3": 2835.0,
+        "anterior_volume_mm3": 1434.0,
+        "posterior_volume_mm3": 1401.0,
+        "voxel_count": 2835,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_250.nii",
+        "timestamp": "2025-12-11T11:15:24.381504"
+      },
+      "measurements": {
+        "total_volume_mm3": 3692.0,
+        "anterior_volume_mm3": 2102.0,
+        "posterior_volume_mm3": 1590.0,
+        "voxel_count": 3692,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_350.nii",
+        "timestamp": "2025-12-11T11:15:24.472241"
+      },
+      "measurements": {
+        "total_volume_mm3": 3271.0,
+        "anterior_volume_mm3": 1700.0,
+        "posterior_volume_mm3": 1571.0,
+        "voxel_count": 3271,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_378.nii",
+        "timestamp": "2025-12-11T11:15:24.569611"
+      },
+      "measurements": {
+        "total_volume_mm3": 3293.0,
+        "anterior_volume_mm3": 1687.0,
+        "posterior_volume_mm3": 1606.0,
+        "voxel_count": 3293,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_205.nii",
+        "timestamp": "2025-12-11T11:15:24.653803"
+      },
+      "measurements": {
+        "total_volume_mm3": 2818.0,
+        "anterior_volume_mm3": 1510.0,
+        "posterior_volume_mm3": 1308.0,
+        "voxel_count": 2818,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_305.nii",
+        "timestamp": "2025-12-11T11:15:24.731738"
+      },
+      "measurements": {
+        "total_volume_mm3": 3369.0,
+        "anterior_volume_mm3": 2025.0,
+        "posterior_volume_mm3": 1344.0,
+        "voxel_count": 3369,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_366.nii",
+        "timestamp": "2025-12-11T11:15:24.824025"
+      },
+      "measurements": {
+        "total_volume_mm3": 3887.0,
+        "anterior_volume_mm3": 2334.0,
+        "posterior_volume_mm3": 1553.0,
+        "voxel_count": 3887,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_317.nii",
+        "timestamp": "2025-12-11T11:15:24.914054"
+      },
+      "measurements": {
+        "total_volume_mm3": 3809.0,
+        "anterior_volume_mm3": 2113.0,
+        "posterior_volume_mm3": 1696.0,
+        "voxel_count": 3809,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_217.nii",
+        "timestamp": "2025-12-11T11:15:24.998035"
+      },
+      "measurements": {
+        "total_volume_mm3": 3175.0,
+        "anterior_volume_mm3": 2102.0,
+        "posterior_volume_mm3": 1073.0,
+        "voxel_count": 3175,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_374.nii",
+        "timestamp": "2025-12-11T11:15:25.096823"
+      },
+      "measurements": {
+        "total_volume_mm3": 4332.0,
+        "anterior_volume_mm3": 2549.0,
+        "posterior_volume_mm3": 1783.0,
+        "voxel_count": 4332,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_274.nii",
+        "timestamp": "2025-12-11T11:15:25.168630"
+      },
+      "measurements": {
+        "total_volume_mm3": 2937.0,
+        "anterior_volume_mm3": 1702.0,
+        "posterior_volume_mm3": 1235.0,
+        "voxel_count": 2937,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_309.nii",
+        "timestamp": "2025-12-11T11:15:25.261948"
+      },
+      "measurements": {
+        "total_volume_mm3": 3974.0,
+        "anterior_volume_mm3": 2061.0,
+        "posterior_volume_mm3": 1913.0,
+        "voxel_count": 3974,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_252.nii",
+        "timestamp": "2025-12-11T11:15:25.352264"
+      },
+      "measurements": {
+        "total_volume_mm3": 3579.0,
+        "anterior_volume_mm3": 2180.0,
+        "posterior_volume_mm3": 1399.0,
+        "voxel_count": 3579,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_352.nii",
+        "timestamp": "2025-12-11T11:15:25.456892"
+      },
+      "measurements": {
+        "total_volume_mm3": 3804.0,
+        "anterior_volume_mm3": 2117.0,
+        "posterior_volume_mm3": 1687.0,
+        "voxel_count": 3804,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_098.nii",
+        "timestamp": "2025-12-11T11:15:25.547540"
+      },
+      "measurements": {
+        "total_volume_mm3": 3299.0,
+        "anterior_volume_mm3": 1913.0,
+        "posterior_volume_mm3": 1386.0,
+        "voxel_count": 3299,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_231.nii",
+        "timestamp": "2025-12-11T11:15:25.645619"
+      },
+      "measurements": {
+        "total_volume_mm3": 2886.0,
+        "anterior_volume_mm3": 1378.0,
+        "posterior_volume_mm3": 1508.0,
+        "voxel_count": 2886,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_331.nii",
+        "timestamp": "2025-12-11T11:15:25.725897"
+      },
+      "measurements": {
+        "total_volume_mm3": 3805.0,
+        "anterior_volume_mm3": 2082.0,
+        "posterior_volume_mm3": 1723.0,
+        "voxel_count": 3805,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_340.nii",
+        "timestamp": "2025-12-11T11:15:25.807889"
+      },
+      "measurements": {
+        "total_volume_mm3": 3427.0,
+        "anterior_volume_mm3": 1878.0,
+        "posterior_volume_mm3": 1549.0,
+        "voxel_count": 3427,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_194.nii",
+        "timestamp": "2025-12-11T11:15:25.881259"
+      },
+      "measurements": {
+        "total_volume_mm3": 3163.0,
+        "anterior_volume_mm3": 1617.0,
+        "posterior_volume_mm3": 1546.0,
+        "voxel_count": 3163,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_223.nii",
+        "timestamp": "2025-12-11T11:15:25.978325"
+      },
+      "measurements": {
+        "total_volume_mm3": 3955.0,
+        "anterior_volume_mm3": 2216.0,
+        "posterior_volume_mm3": 1739.0,
+        "voxel_count": 3955,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_094.nii",
+        "timestamp": "2025-12-11T11:15:26.071289"
+      },
+      "measurements": {
+        "total_volume_mm3": 4290.0,
+        "anterior_volume_mm3": 2676.0,
+        "posterior_volume_mm3": 1614.0,
+        "voxel_count": 4290,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_376.nii",
+        "timestamp": "2025-12-11T11:15:26.166259"
+      },
+      "measurements": {
+        "total_volume_mm3": 3803.0,
+        "anterior_volume_mm3": 1886.0,
+        "posterior_volume_mm3": 1917.0,
+        "voxel_count": 3803,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_276.nii",
+        "timestamp": "2025-12-11T11:15:26.250998"
+      },
+      "measurements": {
+        "total_volume_mm3": 3780.0,
+        "anterior_volume_mm3": 2207.0,
+        "posterior_volume_mm3": 1573.0,
+        "voxel_count": 3780,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_368.nii",
+        "timestamp": "2025-12-11T11:15:26.353169"
+      },
+      "measurements": {
+        "total_volume_mm3": 4557.0,
+        "anterior_volume_mm3": 2710.0,
+        "posterior_volume_mm3": 1847.0,
+        "voxel_count": 4557,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is above normal range. Clinical correlation recommended.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_268.nii",
+        "timestamp": "2025-12-11T11:15:26.436656"
+      },
+      "measurements": {
+        "total_volume_mm3": 3401.0,
+        "anterior_volume_mm3": 1790.0,
+        "posterior_volume_mm3": 1611.0,
+        "voxel_count": 3401,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_215.nii",
+        "timestamp": "2025-12-11T11:15:26.509628"
+      },
+      "measurements": {
+        "total_volume_mm3": 3736.0,
+        "anterior_volume_mm3": 2082.0,
+        "posterior_volume_mm3": 1654.0,
+        "voxel_count": 3736,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_264.nii",
+        "timestamp": "2025-12-11T11:15:26.613749"
+      },
+      "measurements": {
+        "total_volume_mm3": 4002.0,
+        "anterior_volume_mm3": 2272.0,
+        "posterior_volume_mm3": 1730.0,
+        "voxel_count": 4002,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_219.nii",
+        "timestamp": "2025-12-11T11:15:26.698170"
+      },
+      "measurements": {
+        "total_volume_mm3": 2896.0,
+        "anterior_volume_mm3": 1692.0,
+        "posterior_volume_mm3": 1204.0,
+        "voxel_count": 2896,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_319.nii",
+        "timestamp": "2025-12-11T11:15:26.758744"
+      },
+      "measurements": {
+        "total_volume_mm3": 2878.0,
+        "anterior_volume_mm3": 1729.0,
+        "posterior_volume_mm3": 1149.0,
+        "voxel_count": 2878,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_207.nii",
+        "timestamp": "2025-12-11T11:15:26.835690"
+      },
+      "measurements": {
+        "total_volume_mm3": 4359.0,
+        "anterior_volume_mm3": 2409.0,
+        "posterior_volume_mm3": 1950.0,
+        "voxel_count": 4359,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_067.nii",
+        "timestamp": "2025-12-11T11:15:26.920068"
+      },
+      "measurements": {
+        "total_volume_mm3": 2819.0,
+        "anterior_volume_mm3": 1586.0,
+        "posterior_volume_mm3": 1233.0,
+        "voxel_count": 2819,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_004.nii",
+        "timestamp": "2025-12-11T11:15:27.008338"
+      },
+      "measurements": {
+        "total_volume_mm3": 4094.0,
+        "anterior_volume_mm3": 2311.0,
+        "posterior_volume_mm3": 1783.0,
+        "voxel_count": 4094,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_104.nii",
+        "timestamp": "2025-12-11T11:15:27.117821"
+      },
+      "measurements": {
+        "total_volume_mm3": 3972.0,
+        "anterior_volume_mm3": 2263.0,
+        "posterior_volume_mm3": 1709.0,
+        "voxel_count": 3972,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_175.nii",
+        "timestamp": "2025-12-11T11:15:27.194572"
+      },
+      "measurements": {
+        "total_volume_mm3": 2958.0,
+        "anterior_volume_mm3": 1729.0,
+        "posterior_volume_mm3": 1229.0,
+        "voxel_count": 2958,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_075.nii",
+        "timestamp": "2025-12-11T11:15:27.269866"
+      },
+      "measurements": {
+        "total_volume_mm3": 2976.0,
+        "anterior_volume_mm3": 1287.0,
+        "posterior_volume_mm3": 1689.0,
+        "voxel_count": 2976,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_108.nii",
+        "timestamp": "2025-12-11T11:15:27.375225"
+      },
+      "measurements": {
+        "total_volume_mm3": 4463.0,
+        "anterior_volume_mm3": 2628.0,
+        "posterior_volume_mm3": 1835.0,
+        "voxel_count": 4463,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_008.nii",
+        "timestamp": "2025-12-11T11:15:27.452810"
+      },
+      "measurements": {
+        "total_volume_mm3": 3840.0,
+        "anterior_volume_mm3": 2265.0,
+        "posterior_volume_mm3": 1575.0,
+        "voxel_count": 3840,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_143.nii",
+        "timestamp": "2025-12-11T11:15:27.516421"
+      },
+      "measurements": {
+        "total_volume_mm3": 2601.0,
+        "anterior_volume_mm3": 1426.0,
+        "posterior_volume_mm3": 1175.0,
+        "voxel_count": 2601,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_389.nii",
+        "timestamp": "2025-12-11T11:15:27.573338"
+      },
+      "measurements": {
+        "total_volume_mm3": 3357.0,
+        "anterior_volume_mm3": 2044.0,
+        "posterior_volume_mm3": 1313.0,
+        "voxel_count": 3357,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_289.nii",
+        "timestamp": "2025-12-11T11:15:27.652582"
+      },
+      "measurements": {
+        "total_volume_mm3": 3355.0,
+        "anterior_volume_mm3": 1700.0,
+        "posterior_volume_mm3": 1655.0,
+        "voxel_count": 3355,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_297.nii",
+        "timestamp": "2025-12-11T11:15:27.726278"
+      },
+      "measurements": {
+        "total_volume_mm3": 3094.0,
+        "anterior_volume_mm3": 1738.0,
+        "posterior_volume_mm3": 1356.0,
+        "voxel_count": 3094,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_020.nii",
+        "timestamp": "2025-12-11T11:15:27.817078"
+      },
+      "measurements": {
+        "total_volume_mm3": 3764.0,
+        "anterior_volume_mm3": 2252.0,
+        "posterior_volume_mm3": 1512.0,
+        "voxel_count": 3764,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_051.nii",
+        "timestamp": "2025-12-11T11:15:27.905375"
+      },
+      "measurements": {
+        "total_volume_mm3": 3484.0,
+        "anterior_volume_mm3": 1759.0,
+        "posterior_volume_mm3": 1725.0,
+        "voxel_count": 3484,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_132.nii",
+        "timestamp": "2025-12-11T11:15:27.981236"
+      },
+      "measurements": {
+        "total_volume_mm3": 3737.0,
+        "anterior_volume_mm3": 1929.0,
+        "posterior_volume_mm3": 1808.0,
+        "voxel_count": 3737,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_385.nii",
+        "timestamp": "2025-12-11T11:15:28.048431"
+      },
+      "measurements": {
+        "total_volume_mm3": 3913.0,
+        "anterior_volume_mm3": 2440.0,
+        "posterior_volume_mm3": 1473.0,
+        "voxel_count": 3913,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_260.nii",
+        "timestamp": "2025-12-11T11:15:28.129829"
+      },
+      "measurements": {
+        "total_volume_mm3": 3251.0,
+        "anterior_volume_mm3": 1741.0,
+        "posterior_volume_mm3": 1510.0,
+        "voxel_count": 3251,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_360.nii",
+        "timestamp": "2025-12-11T11:15:28.216322"
+      },
+      "measurements": {
+        "total_volume_mm3": 3484.0,
+        "anterior_volume_mm3": 1908.0,
+        "posterior_volume_mm3": 1576.0,
+        "voxel_count": 3484,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_203.nii",
+        "timestamp": "2025-12-11T11:15:28.306507"
+      },
+      "measurements": {
+        "total_volume_mm3": 3489.0,
+        "anterior_volume_mm3": 1979.0,
+        "posterior_volume_mm3": 1510.0,
+        "voxel_count": 3489,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_303.nii",
+        "timestamp": "2025-12-11T11:15:28.393251"
+      },
+      "measurements": {
+        "total_volume_mm3": 3727.0,
+        "anterior_volume_mm3": 2126.0,
+        "posterior_volume_mm3": 1601.0,
+        "voxel_count": 3727,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_372.nii",
+        "timestamp": "2025-12-11T11:15:28.467742"
+      },
+      "measurements": {
+        "total_volume_mm3": 3807.0,
+        "anterior_volume_mm3": 1992.0,
+        "posterior_volume_mm3": 1815.0,
+        "voxel_count": 3807,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_311.nii",
+        "timestamp": "2025-12-11T11:15:28.558476"
+      },
+      "measurements": {
+        "total_volume_mm3": 3497.0,
+        "anterior_volume_mm3": 1849.0,
+        "posterior_volume_mm3": 1648.0,
+        "voxel_count": 3497,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_244.nii",
+        "timestamp": "2025-12-11T11:15:28.646165"
+      },
+      "measurements": {
+        "total_volume_mm3": 3585.0,
+        "anterior_volume_mm3": 2151.0,
+        "posterior_volume_mm3": 1434.0,
+        "voxel_count": 3585,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_327.nii",
+        "timestamp": "2025-12-11T11:15:28.721458"
+      },
+      "measurements": {
+        "total_volume_mm3": 3651.0,
+        "anterior_volume_mm3": 2206.0,
+        "posterior_volume_mm3": 1445.0,
+        "voxel_count": 3651,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_190.nii",
+        "timestamp": "2025-12-11T11:15:28.799225"
+      },
+      "measurements": {
+        "total_volume_mm3": 3850.0,
+        "anterior_volume_mm3": 2109.0,
+        "posterior_volume_mm3": 1741.0,
+        "voxel_count": 3850,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_227.nii",
+        "timestamp": "2025-12-11T11:15:28.872374"
+      },
+      "measurements": {
+        "total_volume_mm3": 3519.0,
+        "anterior_volume_mm3": 1997.0,
+        "posterior_volume_mm3": 1522.0,
+        "voxel_count": 3519,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_090.nii",
+        "timestamp": "2025-12-11T11:15:28.960911"
+      },
+      "measurements": {
+        "total_volume_mm3": 4136.0,
+        "anterior_volume_mm3": 2311.0,
+        "posterior_volume_mm3": 1825.0,
+        "voxel_count": 4136,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_356.nii",
+        "timestamp": "2025-12-11T11:15:29.055085"
+      },
+      "measurements": {
+        "total_volume_mm3": 3967.0,
+        "anterior_volume_mm3": 2092.0,
+        "posterior_volume_mm3": 1875.0,
+        "voxel_count": 3967,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_235.nii",
+        "timestamp": "2025-12-11T11:15:29.157681"
+      },
+      "measurements": {
+        "total_volume_mm3": 3587.0,
+        "anterior_volume_mm3": 1994.0,
+        "posterior_volume_mm3": 1593.0,
+        "voxel_count": 3587,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_335.nii",
+        "timestamp": "2025-12-11T11:15:29.223096"
+      },
+      "measurements": {
+        "total_volume_mm3": 2860.0,
+        "anterior_volume_mm3": 1451.0,
+        "posterior_volume_mm3": 1409.0,
+        "voxel_count": 2860,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_248.nii",
+        "timestamp": "2025-12-11T11:15:29.311504"
+      },
+      "measurements": {
+        "total_volume_mm3": 3786.0,
+        "anterior_volume_mm3": 2040.0,
+        "posterior_volume_mm3": 1746.0,
+        "voxel_count": 3786,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_155.nii",
+        "timestamp": "2025-12-11T11:15:29.407404"
+      },
+      "measurements": {
+        "total_volume_mm3": 4032.0,
+        "anterior_volume_mm3": 2188.0,
+        "posterior_volume_mm3": 1844.0,
+        "voxel_count": 4032,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_036.nii",
+        "timestamp": "2025-12-11T11:15:29.500821"
+      },
+      "measurements": {
+        "total_volume_mm3": 3576.0,
+        "anterior_volume_mm3": 1904.0,
+        "posterior_volume_mm3": 1672.0,
+        "voxel_count": 3576,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_136.nii",
+        "timestamp": "2025-12-11T11:15:29.614269"
+      },
+      "measurements": {
+        "total_volume_mm3": 3274.0,
+        "anterior_volume_mm3": 1758.0,
+        "posterior_volume_mm3": 1516.0,
+        "voxel_count": 3274,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_381.nii",
+        "timestamp": "2025-12-11T11:15:29.706336"
+      },
+      "measurements": {
+        "total_volume_mm3": 3484.0,
+        "anterior_volume_mm3": 1787.0,
+        "posterior_volume_mm3": 1697.0,
+        "voxel_count": 3484,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_393.nii",
+        "timestamp": "2025-12-11T11:15:29.788949"
+      },
+      "measurements": {
+        "total_volume_mm3": 3983.0,
+        "anterior_volume_mm3": 2198.0,
+        "posterior_volume_mm3": 1785.0,
+        "voxel_count": 3983,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_124.nii",
+        "timestamp": "2025-12-11T11:15:29.910400"
+      },
+      "measurements": {
+        "total_volume_mm3": 3646.0,
+        "anterior_volume_mm3": 1983.0,
+        "posterior_volume_mm3": 1663.0,
+        "voxel_count": 3646,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_024.nii",
+        "timestamp": "2025-12-11T11:15:29.995152"
+      },
+      "measurements": {
+        "total_volume_mm3": 4379.0,
+        "anterior_volume_mm3": 2576.0,
+        "posterior_volume_mm3": 1803.0,
+        "voxel_count": 4379,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_171.nii",
+        "timestamp": "2025-12-11T11:15:30.058031"
+      },
+      "measurements": {
+        "total_volume_mm3": 3861.0,
+        "anterior_volume_mm3": 2128.0,
+        "posterior_volume_mm3": 1733.0,
+        "voxel_count": 3861,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_163.nii",
+        "timestamp": "2025-12-11T11:15:30.141732"
+      },
+      "measurements": {
+        "total_volume_mm3": 3621.0,
+        "anterior_volume_mm3": 1908.0,
+        "posterior_volume_mm3": 1713.0,
+        "voxel_count": 3621,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_126.nii",
+        "timestamp": "2025-12-11T11:15:30.237617"
+      },
+      "measurements": {
+        "total_volume_mm3": 3094.0,
+        "anterior_volume_mm3": 1797.0,
+        "posterior_volume_mm3": 1297.0,
+        "voxel_count": 3094,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_026.nii",
+        "timestamp": "2025-12-11T11:15:30.307733"
+      },
+      "measurements": {
+        "total_volume_mm3": 3899.0,
+        "anterior_volume_mm3": 2242.0,
+        "posterior_volume_mm3": 1657.0,
+        "voxel_count": 3899,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_138.nii",
+        "timestamp": "2025-12-11T11:15:30.380029"
+      },
+      "measurements": {
+        "total_volume_mm3": 2890.0,
+        "anterior_volume_mm3": 1462.0,
+        "posterior_volume_mm3": 1428.0,
+        "voxel_count": 2890,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_038.nii",
+        "timestamp": "2025-12-11T11:15:30.466435"
+      },
+      "measurements": {
+        "total_volume_mm3": 3700.0,
+        "anterior_volume_mm3": 2149.0,
+        "posterior_volume_mm3": 1551.0,
+        "voxel_count": 3700,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_145.nii",
+        "timestamp": "2025-12-11T11:15:30.555908"
+      },
+      "measurements": {
+        "total_volume_mm3": 4135.0,
+        "anterior_volume_mm3": 2478.0,
+        "posterior_volume_mm3": 1657.0,
+        "voxel_count": 4135,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_045.nii",
+        "timestamp": "2025-12-11T11:15:30.628482"
+      },
+      "measurements": {
+        "total_volume_mm3": 3367.0,
+        "anterior_volume_mm3": 1668.0,
+        "posterior_volume_mm3": 1699.0,
+        "voxel_count": 3367,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_034.nii",
+        "timestamp": "2025-12-11T11:15:30.703503"
+      },
+      "measurements": {
+        "total_volume_mm3": 3823.0,
+        "anterior_volume_mm3": 2227.0,
+        "posterior_volume_mm3": 1596.0,
+        "voxel_count": 3823,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_383.nii",
+        "timestamp": "2025-12-11T11:15:30.771826"
+      },
+      "measurements": {
+        "total_volume_mm3": 3549.0,
+        "anterior_volume_mm3": 1941.0,
+        "posterior_volume_mm3": 1608.0,
+        "voxel_count": 3549,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_049.nii",
+        "timestamp": "2025-12-11T11:15:30.856614"
+      },
+      "measurements": {
+        "total_volume_mm3": 4046.0,
+        "anterior_volume_mm3": 2279.0,
+        "posterior_volume_mm3": 1767.0,
+        "voxel_count": 4046,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_149.nii",
+        "timestamp": "2025-12-11T11:15:30.991287"
+      },
+      "measurements": {
+        "total_volume_mm3": 3440.0,
+        "anterior_volume_mm3": 1919.0,
+        "posterior_volume_mm3": 1521.0,
+        "voxel_count": 3440,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_057.nii",
+        "timestamp": "2025-12-11T11:15:31.079956"
+      },
+      "measurements": {
+        "total_volume_mm3": 3634.0,
+        "anterior_volume_mm3": 2091.0,
+        "posterior_volume_mm3": 1543.0,
+        "voxel_count": 3634,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_157.nii",
+        "timestamp": "2025-12-11T11:15:31.167020"
+      },
+      "measurements": {
+        "total_volume_mm3": 3620.0,
+        "anterior_volume_mm3": 1838.0,
+        "posterior_volume_mm3": 1782.0,
+        "voxel_count": 3620,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_102.nii",
+        "timestamp": "2025-12-11T11:15:31.235169"
+      },
+      "measurements": {
+        "total_volume_mm3": 4001.0,
+        "anterior_volume_mm3": 2271.0,
+        "posterior_volume_mm3": 1730.0,
+        "voxel_count": 4001,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_161.nii",
+        "timestamp": "2025-12-11T11:15:31.320008"
+      },
+      "measurements": {
+        "total_volume_mm3": 4003.0,
+        "anterior_volume_mm3": 2175.0,
+        "posterior_volume_mm3": 1828.0,
+        "voxel_count": 4003,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_173.nii",
+        "timestamp": "2025-12-11T11:15:31.388738"
+      },
+      "measurements": {
+        "total_volume_mm3": 3264.0,
+        "anterior_volume_mm3": 1761.0,
+        "posterior_volume_mm3": 1503.0,
+        "voxel_count": 3264,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_370.nii",
+        "timestamp": "2025-12-11T11:15:31.468852"
+      },
+      "measurements": {
+        "total_volume_mm3": 3820.0,
+        "anterior_volume_mm3": 1982.0,
+        "posterior_volume_mm3": 1838.0,
+        "voxel_count": 3820,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_301.nii",
+        "timestamp": "2025-12-11T11:15:31.546962"
+      },
+      "measurements": {
+        "total_volume_mm3": 3421.0,
+        "anterior_volume_mm3": 1749.0,
+        "posterior_volume_mm3": 1672.0,
+        "voxel_count": 3421,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_180.nii",
+        "timestamp": "2025-12-11T11:15:31.634715"
+      },
+      "measurements": {
+        "total_volume_mm3": 3157.0,
+        "anterior_volume_mm3": 1761.0,
+        "posterior_volume_mm3": 1396.0,
+        "voxel_count": 3157,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_337.nii",
+        "timestamp": "2025-12-11T11:15:31.713248"
+      },
+      "measurements": {
+        "total_volume_mm3": 3380.0,
+        "anterior_volume_mm3": 1826.0,
+        "posterior_volume_mm3": 1554.0,
+        "voxel_count": 3380,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_229.nii",
+        "timestamp": "2025-12-11T11:15:31.787108"
+      },
+      "measurements": {
+        "total_volume_mm3": 3648.0,
+        "anterior_volume_mm3": 1866.0,
+        "posterior_volume_mm3": 1782.0,
+        "voxel_count": 3648,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_329.nii",
+        "timestamp": "2025-12-11T11:15:31.847076"
+      },
+      "measurements": {
+        "total_volume_mm3": 3876.0,
+        "anterior_volume_mm3": 2197.0,
+        "posterior_volume_mm3": 1679.0,
+        "voxel_count": 3876,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_354.nii",
+        "timestamp": "2025-12-11T11:15:31.913043"
+      },
+      "measurements": {
+        "total_volume_mm3": 3363.0,
+        "anterior_volume_mm3": 1985.0,
+        "posterior_volume_mm3": 1378.0,
+        "voxel_count": 3363,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_325.nii",
+        "timestamp": "2025-12-11T11:15:32.005326"
+      },
+      "measurements": {
+        "total_volume_mm3": 3918.0,
+        "anterior_volume_mm3": 2087.0,
+        "posterior_volume_mm3": 1831.0,
+        "voxel_count": 3918,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_225.nii",
+        "timestamp": "2025-12-11T11:15:32.075230"
+      },
+      "measurements": {
+        "total_volume_mm3": 2727.0,
+        "anterior_volume_mm3": 1407.0,
+        "posterior_volume_mm3": 1320.0,
+        "voxel_count": 2727,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_092.nii",
+        "timestamp": "2025-12-11T11:15:32.151642"
+      },
+      "measurements": {
+        "total_volume_mm3": 3382.0,
+        "anterior_volume_mm3": 1743.0,
+        "posterior_volume_mm3": 1639.0,
+        "voxel_count": 3382,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    },
+    {
+      "patient_info": {
+        "study": "hippocampus_358.nii",
+        "timestamp": "2025-12-11T11:15:32.228888"
+      },
+      "measurements": {
+        "total_volume_mm3": 3339.0,
+        "anterior_volume_mm3": 1800.0,
+        "posterior_volume_mm3": 1539.0,
+        "voxel_count": 3339,
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "voxel_volume_mm3": 1.0
+      },
+      "interpretation": "Volume is within normal range.",
+      "model_info": {
+        "name": "Hippocampus Segmentation U-Net",
+        "version": "1.0",
+        "trained_on": "Medical Decathlon Hippocampus Dataset"
+      }
+    }
+  ]
+}

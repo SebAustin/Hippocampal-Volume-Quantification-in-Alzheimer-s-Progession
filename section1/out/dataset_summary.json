@@ -1,0 +1,36 @@
+{
+  "total_subjects": 260,
+  "excluded_subjects": 0,
+  "curated_subjects": 260,
+  "volume_statistics": {
+    "mean_mm3": 3295.2076923076925,
+    "std_mm3": 432.52184820144936,
+    "min_mm3": 2382.0,
+    "max_mm3": 4401.0,
+    "median_mm3": 3326.5
+  },
+  "voxel_spacing": {
+    "mean": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "std": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "image_dimensions": {
+    "mean_shape": [
+      35,
+      49,
+      35
+    ],
+    "most_common_shape": [
+      35,
+      51,
+      36
+    ]
+  }
+}

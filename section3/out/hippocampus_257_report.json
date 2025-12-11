@@ -1,0 +1,24 @@
+{
+  "patient_info": {
+    "study": "hippocampus_257.nii",
+    "timestamp": "2025-12-11T11:15:18.688830"
+  },
+  "measurements": {
+    "total_volume_mm3": 3412.0,
+    "anterior_volume_mm3": 1720.0,
+    "posterior_volume_mm3": 1692.0,
+    "voxel_count": 3412,
+    "voxel_spacing_mm": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "voxel_volume_mm3": 1.0
+  },
+  "interpretation": "Volume is within normal range.",
+  "model_info": {
+    "name": "Hippocampus Segmentation U-Net",
+    "version": "1.0",
+    "trained_on": "Medical Decathlon Hippocampus Dataset"
+  }
+}
